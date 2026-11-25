@@ -1,12 +1,14 @@
 # GenFobber Example - Seeed ESP32-C5
 # https://github.com/andrewfraley/genfobber-esphome
+# Originally found on Reddit
 
 # Seeed ESP32-C5 
-# https://amzn.to/3LtYKpJ
+# 
 
 # Available Pins
-# IO2 | IO1
-# IO41 | IO42
+# Left                          | Right
+# LP_GPI01 - GPI01-ADC1/A0 - D0 | VBUS 5V
+# LP_GPI00 - GPIO0 | IO42
 # IO39 | IO40
 # IO37 | IO38
 # IO35 | IO36
