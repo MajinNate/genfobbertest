@@ -3,7 +3,6 @@
 # Originally found on Reddit
 
 # Seeed ESP32-C5 
-# 
 
 # Available Pins
 #                            Left   | Right
@@ -16,7 +15,7 @@
 # RESET   -  CHIP_PU -              |       GPIO28 - BOOT
 
 esphome:
-  name: genfobber-tcan485
+  name: genfobber-seedesp32c5
 
 esp32:
   board: esp32dev
@@ -61,7 +60,7 @@ packages:
             cc1101_gdo2_pin: "12"  # 8 - White
 
             # Dry Contact Input Pin
-            dry_contact_pin: "7"
+            dry_contact_pin: "7"   # 2 Wire Start - Purple/white
             dry_contact_inverted: "true"
 
             # Start/Stop Generator Transmission Codes
