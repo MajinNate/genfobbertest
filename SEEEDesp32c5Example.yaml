@@ -51,17 +51,17 @@ packages:
             cc1101_frequency: "433.92MHz"
 
             # CC1101 Pins
-            # GND                 # 1 - Black
-            # VCC (+3.3V)         # 2 - Red
-            cc1101_gdo0_pin: "25" # 3 - Blue
-            cc1101_cs_pin: "5"    # 4 - Green
-            spi_clk_pin: "12"     # 5 - Yellow
-            spi_mosi_pin: "32"    # 6 - Orange
-            spi_miso_pin: "33"    # 7 - Purple
-            cc1101_gdo2_pin: "34" # 8 - White
+            # GND                  # 1 - Black
+            # VCC (+3.3V)          # 2 - Red
+            cc1101_gdo0_pin: "11"  # 3 - Blue
+            cc1101_cs_pin: "25"    # 4 - Green
+            spi_clk_pin: "8"       # 5 - Yellow
+            spi_mosi_pin: "10"     # 6 - Orange
+            spi_miso_pin: "9"      # 7 - Purple
+            cc1101_gdo2_pin: "12"  # 8 - White
 
             # Dry Contact Input Pin
-            dry_contact_pin: "18"
+            dry_contact_pin: "7"
             dry_contact_inverted: "true"
 
             # Start/Stop Generator Transmission Codes
