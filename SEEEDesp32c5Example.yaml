@@ -6,19 +6,14 @@
 # 
 
 # Available Pins
-# Left                          | Right
-# LP_GPI01 - GPI01-ADC1/A0 - D0 | VBUS 5V
-# LP_GPI00 - GPIO0 | IO42
-# IO39 | IO40
-# IO37 | IO38
-# IO35 | IO36
-# IO48 | IO45
-# IO21 | IO47
-# IO13 | IO14
-# IO11 | IO12
-# GND | IO46
-# GND | GND
-# V3 | +5V
+#                            Left   | Right
+# LP_GPI01 - GPI01   - ADC1/A0 - D0 | VBUS 5V
+# LP_GPI00 - GPIO0   -           D1 | 3.3V-OUT
+#            GPIO25  -           D2 | D10 - GPIO10 - SPI_MOSI
+#            GPIO7   -           D3 | D9  - GPIO9  - SPI_MISO
+# 12C_SDA -  GPIO23  -           D4 | D8  - GPIO8  - SPI_SCK
+# UOTXD   -  GPIO24  -           D5 | D7  - GPIO12 - UORXD
+# RESET   -  CHIP_PU -              |       GPIO28 - BOOT
 
 esphome:
   name: genfobber-tcannect
