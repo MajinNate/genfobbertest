@@ -15,10 +15,11 @@
 # RESET   -  CHIP_PU -              |       GPIO28 - BOOT
 
 esphome:
-  name: genfobber-seedesp32c5
+  name: genfobber
+  friendly_name: GenFobber
 
 esp32:
-  board: esp32dev
+  board: esp32c5
   framework:
     type: arduino
 
