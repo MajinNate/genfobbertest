@@ -37,7 +37,8 @@ ota:
 
 packages:
   genfobber:
-      url: https://github.com/andrewfraley/genfobber-esphome.git
+      url: https://github.com/MajinNate/genfobbertest.git
+      # https://github.com/andrewfraley/genfobber-esphome.git
       ref: main
       refresh: 0s
       files:
