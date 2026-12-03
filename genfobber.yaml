@@ -14,7 +14,7 @@ substitutions:
   spi_miso_pin: "9"
 
   # CC1101 Pin Configuration
-  cc1101_cs_pin: "25"   # AKA CSN
+  cc1101_cs_pin: "23"   # AKA CSN
   cc1101_gdo0_pin: "11"
   cc1101_gdo2_pin: "12"
 
