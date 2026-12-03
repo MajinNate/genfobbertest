@@ -55,7 +55,7 @@ packages:
             # GND                  # 1 - Black
             # VCC (+3.3V)          # 2 - Red
             cc1101_gdo0_pin: "11"  # 3 - Blue
-            cc1101_cs_pin: "25"    # 4 - Green
+            cc1101_cs_pin: "23"    # 4 - Green
             spi_clk_pin: "8"       # 5 - Yellow
             spi_mosi_pin: "10"     # 6 - Orange
             spi_miso_pin: "9"      # 7 - Purple
