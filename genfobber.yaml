@@ -114,7 +114,7 @@ switch:
 # Exposed to Home Assistant: state "on" = closed, "off" = open (with inverted: true).
 binary_sensor:
   - platform: gpio
-    name: "${friendly_name} Dry Contact"
+    name: "Genfob Dry Contact"
     id: physical_button
     pin:
       number: ${dry_contact_pin}
@@ -141,7 +141,7 @@ binary_sensor:
 # Transmit buttons
 button:
   - platform: template
-    name: "${friendly_name} Start Generator"
+    name: "Genfob Start Generator"
     id: cc1101_start_generator
     icon: mdi:power
     on_press:
@@ -161,7 +161,7 @@ button:
           tag: ${log_tag}
 
   - platform: template
-    name: "${friendly_name} Stop Generator"
+    name: "Genfob Stop Generator"
     id: cc1101_stop_generator
     icon: mdi:power-off
     on_press:
