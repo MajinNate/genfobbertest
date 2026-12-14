@@ -2,7 +2,7 @@
 # This template includes all the CC1101 functionality with configurable pins and button codes
 
 substitutions:
-  log_level: "INFO"  # VERBOSE / DEBUG / INFO / WARN
+  log_level: "VERBOSE"  # VERBOSE / DEBUG / INFO / WARN
   log_tag: "genfobber"
 
   # CC1101 Frequency Configuration
